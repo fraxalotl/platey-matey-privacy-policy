@@ -28,7 +28,7 @@ The [full policy](https://fraxalotl.github.io/platey-matey-privacy-policy/) expl
 
 ## Questions
 
-Use **Report a Bug** in the Profile tab of Platey Matey for any privacy question or request.
+Open an issue here on GitHub ideally for privacy questions or requests, or alternatively, use **Report a Bug** in the Profile tab of Platey Matey as a last resort. Github is ideal though.
 
 ## Updating the policy
 
